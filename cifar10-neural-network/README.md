@@ -2,6 +2,18 @@
 
 A PyTorch fully connected neural network trained and evaluated on the CIFAR-10 image classification dataset.
 
+![CIFAR-10 cover](images/01_cover.png)
+
+## Preview
+
+![Training loss and accuracy](images/02_training_loss_accuracy.png)
+
+![Confusion matrix](images/03_confusion_matrix.png)
+
+![Class distribution](images/04_class_distribution.png)
+
+![Per-class accuracy](images/05_per_class_accuracy.png)
+
 ## Model
 
 ```text
